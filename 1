@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vive Detailing — Mobile & Restoration Detailing (Salt Lake City)</title>
+  <meta name="description" content="Vive Detailing — mobile car detailing & restoration in Salt Lake City. Deep clean, paint correction, ceramic coatings, and mobile service that comes to you." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    /* ===== Reset & base ===== */
+    :root{
+      --accent:#0f766e; /* teal-ish */
+      --accent-2:#064e3b;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f8fafc;
+      --radius:14px;
+      --container:1100px;
+      --shadow: 0 6px 20px rgba(15,23,42,0.08);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#0f172a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#f8fafc 0%, #ffffff 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 20px;
+    }
+    .wrap{max-width:var(--container);margin:0 auto}
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0;
+    }
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{
+      width:56px;height:56px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      border-radius:12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;
+      box-shadow: var(--shadow);
+    }
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(15,118,110,0.18)}
+    main{margin-top:20px}
+    /* ===== hero ===== */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-bottom:36px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));
+      padding:28px;border-radius:18px;box-shadow:var(--shadow);
+    }
+    h1{font-size:32px;margin:0 0 10px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .badges{display:flex;gap:10px;margin-bottom:16px}
+    .badge{padding:6px 10px;background:#eef2f2;border-radius:999px;font-weight:700;font-size:13px;color:var(--accent-2)}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+    .book-btn{background:var(--accent);color:white;padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:800}
+    .secondary{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700}
+    /* image card */
+    .hero-photo{
+      border-radius:18px;overflow:hidden;height:100%;
+      background: linear-gradient(0deg, rgba(6,78,59,0.08), rgba(15,118,110,0.06));
+      display:flex;align-items:center;justify-content:center;
+      padding:18px;
+    }
+    .hero-photo img{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;min-height:260px}
+    /* ===== services ===== */
+    .section{margin:34px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+    .service-title{margin:6px 0 10px;font-weight:700}
+    .price{font-weight:800;font-size:18px;color:var(--accent-2)}
+    /* pricing table */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:12px 10px;text-align:left;border-bottom:1px solid #eef2f4}
+    th{font-weight:800;color:var(--muted);font-size:13px}
+    /* about row */
+    .about{display:flex;gap:20px;align-items:center}
+    .about img{width:160px;height:120px;object-fit:cover;border-radius:12px;box-shadow:var(--shadow)}
+    /* footer */
+    footer{margin-top:34px;padding:22px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+    .socials a{margin-right:8px;text-decoration:none;color:var(--muted);font-weight:700}
+    /* responsive */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr 1fr}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:720px){
+      body{padding:18px}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      nav{display:none}
+      .hero{grid-template-columns:1fr;gap:18px}
+      .grid-3{grid-template-columns:1fr}
+      .hero-photo img{min-height:180px}
+    }
+    /* small helper */
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">VD</div>
+        <div>
+          <div style="font-weight:800">Vive Detailing</div>
+          <div style="font-size:12px;color:var(--muted)">Salt Lake City • Mobile Detailing</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div>
+        <a class="cta" href="tel:+18005550123">Call: (800) 555-0123</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <div class="badges" aria-hidden="true">
+            <div class="badge">Mobile Service</div>
+            <div class="badge">Ceramic Coatings</div>
+            <div class="badge">Paint Correction</div>
+          </div>
+
+          <h1>Vive Detailing — Keep your car looking like new</h1>
+          <p class="lead">We bring professional mobile detailing and restoration to your home or workplace across Salt Lake City. Paint correction, deep interior restoration, ceramic coatings, and seasonal prep that extends the life of your finish.</p>
+
+          <div class="hero-ctas">
+            <!-- Book button: mailto with subject & body pre-filled -->
+            <a class="book-btn" href="mailto:info@vivedetailing.com?subject=Booking%20Request&body=Hi%20Vive%20Detailing%2C%0A%0AI%27d%20like%20to%20book%20a%20detail.%20Preferred%20date%3A%20%0APreferred%20service%3A%20%0AName%3A%20%0APhone%3A%20%0AAddress%3A%20">Book a Mobile Detail</a>
+
+            <a class="secondary" href="#pricing">See Pricing</a>
+
+            <a href="#contact" style="align-self:center;text-decoration:none;color:var(--muted);font-weight:700">Get a Free Quote →</a>
+          </div>
+
+          <p style="margin-top:14px;font-size:13px;color:var(--muted)">Serving Salt Lake City and surrounding neighborhoods. Fully insured and satisfaction guaranteed.</p>
+        </div>
+
+        <div class="hero-photo" role="img" aria-label="Car getting detailed">
+          <!-- Replace src with your own hero image -->
+          <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Professional car detailing">
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <h2 style="margin-bottom:12px">Our Services</h2>
+        <div class="grid-3">
+          <div class="card">
+            <div style="font-size:20px;font-weight:800">Mobile Exterior Detail</div>
+            <div class="service-title">Wash, clay, polish, and protect</div>
+            <div class="muted">Includes wheel cleaning, trim restoration, tire shine, and hand-dry.</div>
+            <div style="margin-top:12px" class="price">$89+</div>
+          </div>
+
+          <div class="card">
+            <div style="font-size:20px;font-weight:800">Interior Deep Clean</div>
+            <div class="service-title">Carpet extraction, leather conditioning</div>
+            <div class="muted">Sanitizing, stain removal, and full interior detail.</div>
+            <div style="margin-top:12px" class="price">$129+</div>
+          </div>
+
+          <div class="card">
+            <div style="font-size:20px;font-weight:800">Paint Correction & Coatings</div>
+            <div class="service-title">Swirl removal, polish, and ceramic coating</div>
+            <div class="muted">Long-lasting protection and gloss boost.</div>
+            <div style="margin-top:12px" class="price">$399+</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <h2 style="margin-bottom:10px">Sample Pricing</h2>
+        <div class="card" style="padding:0;overflow:hidden">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Estimated Time</th>
+                <th>Starting Price (USD)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Exterior Express Wash</td><td>45–60 min</td><td>$49</td></tr>
+              <tr><td>Exterior Full Detail</td><td>2–3 hours</td><td>$89</td></tr>
+              <tr><td>Interior Deep Clean</td><td>2–4 hours</td><td>$129</td></tr>
+              <tr><td>Paint Correction (single stage)</td><td>4–8 hours</td><td>$299</td></tr>
+              <tr><td>Ceramic Coating (single stage)</td><td>1–2 days (curing)</td><td>$699+</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="margin-top:8px">All prices are starting estimates — final price depends on vehicle size and condition. We travel to you (mobile service) — travel fee may apply outside Salt Lake City limits.</p>
+      </section>
+
+      <section id="about" class="section">
+        <h2 style="margin-bottom:12px">About Vive Detailing</h2>
+        <div class="card about">
+          <div style="flex:1">
+            <p style="margin-top:0"><strong>Vive Detailing</strong> is a locally owned mobile detailing and restoration company based in Salt Lake City. We specialize in deep interior restoration, paint correction, and ceramic coatings to keep vehicles looking fresh and protected through winter and beyond.</p>
+            <p class="muted" style="margin-bottom:8px">Owners: Luis Vega & Hernan L. Villanueva.</p>
+            <p style="margin:0"><strong>Address:</strong> 5692 Braemar Court, West Valley City, UT 84128</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop&s=placeholder" alt="Detailing team" />
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2 style="margin-bottom:12px">Contact & Booking</h2>
+        <div class="grid-3" style="grid-template-columns:1fr 1fr;gap:16px">
+          <div class="card">
+            <p style="margin-top:0">Ready to book? Send us a quick email or call:</p>
+            <p style="margin:0.25rem 0"><strong>Email:</strong> <a href="mailto:info@vivedetailing.com">info@vivedetailing.com</a></p>
+            <p style="margin:0.25rem 0"><strong>Phone:</strong> <a href="tel:+18005550123">(800) 555-0123</a></p>
+            <p style="margin:0.25rem 0"><strong>Service Area:</strong> Salt Lake City and surrounding neighborhoods</p>
+
+            <div style="margin-top:12px">
+              <a class="book-btn" href="mailto:info@vivedetailing.com?subject=Booking%20Request">Email to Book</a>
+              <a style="margin-left:8px" class="secondary" href="tel:+18005550123">Call Now</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <p style="margin-top:0;font-weight:800">Quick booking form</p>
+            <form onsubmit="event.preventDefault(); alert('This is a demo form. The Book button opens your email client instead.');" aria-label="Demo booking form">
+              <label style="display:block;margin-top:8px">Name
+                <input required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef0" placeholder="Your full name">
+              </label>
+              <label style="display:block;margin-top:8px">Phone
+                <input required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef0" placeholder="(123) 456-7890">
+              </label>
+              <label style="display:block;margin-top:8px">Service
+                <select style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef0">
+                  <option>Exterior Full Detail</option>
+                  <option>Interior Deep Clean</option>
+                  <option>Paint Correction</option>
+                  <option>Ceramic Coating</option>
+                </select>
+              </label>
+              <div style="margin-top:10px;display:flex;gap:8px">
+                <a class="book-btn" href="mailto:info@vivedetailing.com?subject=Booking%20Request&body=Hi%20Vive%20Detailing%2C%0A%0AI%27d%20like%20to%20book%20a%20detail.%20Preferred%20date%3A%20%0APreferred%20service%3A%20Exterior%20Full%20Detail%0AName%3A%20%0APhone%3A%20%0AAddress%3A%20">Email to Book</a>
+                <button class="secondary" type="button" onclick="window.open('https://www.google.com/maps/search/?api=1&query=5692+Braemar+Court+West+Valley+City+UT','_blank')">Open Map</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted">© <span id="yr"></span> Vive Detailing — All rights reserved.</div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Yelp">Yelp</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small JS helpers
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Replace hero image src to avoid mixed content if you host locally without https
+    // (This script is only a minimal example; replace images with your own.)
+  </script>
+</body>
+</html>
